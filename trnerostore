@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>جروبات TR NERO</title>
+  <style>
+    body {
+      background: #0b0f1a;
+      color: #fff;
+      font-family: 'Cairo', sans-serif;
+      text-align: center;
+    }
+
+    .header {
+      padding: 20px;
+    }
+
+    .header img {
+      width: 80%;
+      border-radius: 12px;
+      box-shadow: 0 0 20px #00f;
+    }
+
+    h1 {
+      color: #00f0ff;
+      margin-top: 10px;
+    }
+
+    .card {
+      background: #11192a;
+      border: 1px solid #00f0ff;
+      border-radius: 15px;
+      margin: 20px;
+      padding: 20px;
+      box-shadow: 0 0 15px #00f0ff55;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      margin-top: 10px;
+      border-radius: 10px;
+      text-decoration: none;
+      background: #00f0ff;
+      color: #000;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0ff;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="banner.jpg" alt="Cesar">
+    <h1>جروبات سيزار</h1>
+    <p>خدمة سريعة • دعم مستمر • ثقة في التعامل</p>
+  </div>
+
+  <div class="card">
+    <h2>بيع وشراء حسابات 1</h2>
+    <a href="https://chat.whatsapp.com/J3jmEUePcOmCCOECsGgKJr?mode=ems_copy_c" class="btn">انضم واتساب</a>
+  </div>
+
+  <div class="card">
+    <h2>بيع وشراء حسابات 2</h2>
+    <a href="https://chat.whatsapp.com/I10FoeRGXykAuR5NAk0GPi?mode=ems_copy_c" class="btn">انضم واتساب</a>
+  </div>
+
+  <div class="card">
+    <h2>تواصل</h2>
+    <a href="https://wa.me/249969028903" class="btn">واتساب</a>
+  </div>
+</body>
+</html>
